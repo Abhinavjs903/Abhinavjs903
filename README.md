@@ -30,8 +30,7 @@ I enjoy taking ideas from problem discovery to working prototypes — especially
 
 ### 🤝 Let's Connect
 
-- LinkedIn: [Your LinkedIn URL]
-- Portfolio: [Your Portfolio URL]
-- Email: [Your Professional Email]
+- LinkedIn: https://www.linkedin.com/in/abhinavdixit93/
+- Email: abhinavmait300@gmail.com
 
 Always interested in building useful products and collaborating with people who enjoy solving real problems.
